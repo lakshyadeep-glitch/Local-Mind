@@ -12,13 +12,10 @@ A locally running AI desktop assistant powered by **Ollama and Qwen3**, built wi
   <strong>A personal AI workspace designed to run locally on your computer.</strong>
 </p>
 
-<p align="center">
-  ![Version](https://img.shields.io/badge/version-0.1.0-blue)
-  ![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)
-  ![AI](https://img.shields.io/badge/AI-Qwen3-orange)
-  ![Runtime](https://img.shields.io/badge/runtime-Ollama-black)
-  ![License](https://img.shields.io/badge/license-TBD-lightgrey)
-</p>
+![Version](https://img.shields.io/badge/version-0.1.0-blue)
+![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)
+![AI](https://img.shields.io/badge/AI-Qwen3-orange)
+![Runtime](https://img.shields.io/badge/runtime-Ollama-black)
 
 ---
 
@@ -34,11 +31,7 @@ The goal is simple: create a lightweight, accessible and customizable AI workspa
 
 ## Screenshots
 
-<!-- Add your actual application screenshots here -->
-
-| Chat Interface | Settings |
-|---|---|
-| ![Chat Interface](docs/screenshots/chat.png) | ![Settings](docs/screenshots/settings.png) |
+*Screenshots coming soon.*
 
 ## Features
 
@@ -65,11 +58,11 @@ The goal is simple: create a lightweight, accessible and customizable AI workspa
 
 ## Download
 
-**Windows**
+### Windows
 
-[Download LocalMind](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest)
+**[Download LocalMind](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest)**
 
-> The downloadable Windows installer will be published here when a release is available.
+The Windows installer will be published here when the first downloadable release is ready.
 
 ### Requirements
 
@@ -77,7 +70,7 @@ The goal is simple: create a lightweight, accessible and customizable AI workspa
 - Ollama installed and running.
 - Qwen3 1.7B model downloaded.
 
-Install the model using:
+Download the model using:
 
 ```bash
 ollama pull qwen3:1.7b

@@ -2,26 +2,26 @@
 
 ### Your AI. Your Machine. Your Space.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest)">
-&#x20;   \<img src="[https://img.shields.io/badge/DOWNLOAD-LOCALMIND_v0.1.0-success?style=for-the-badge&logo=windows](https://img.shields.io/badge/DOWNLOAD-LOCALMIND_v0.1.0-success?style=for-the-badge\&logo=windows)" alt="Download LocalMind">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest">
+    <img src="https://img.shields.io/badge/DOWNLOAD-LOCALMIND_v0.1.0-success?style=for-the-badge&logo=windows" alt="Download LocalMind">
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<img src="src-tauri/icons/localmind-logo.svg" width="110" alt="LocalMind logo">
-\</p>
+<p align="center">
+  <img src="src-tauri/icons/localmind-logo.svg" width="110" alt="LocalMind logo">
+</p>
 
-\<p align="center">
-&#x20; \<strong>A personal AI workspace designed to run locally on your computer.\</strong>
-\</p>
+<p align="center">
+  <strong>A personal AI workspace designed to run locally on your computer.</strong>
+</p>
 
 A locally running AI desktop assistant powered by **Ollama and Qwen3**, built with React, Tauri and SQLite.
 
-
-
-\
-
+![Version](https://img.shields.io/badge/version-0.1.0-blue)
+![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)
+![AI](https://img.shields.io/badge/AI-Qwen3-orange)
+![Runtime](https://img.shields.io/badge/runtime-Ollama-black)
 
 ---
 
@@ -39,15 +39,15 @@ The goal is simple: create a lightweight, accessible and customizable AI workspa
 
 ### Dark Mode — Main Interface
 
-
+![LocalMind Main Interface](docs/screenshots/main-chat.png)
 
 ### Settings
 
-
+![LocalMind Settings](docs/screenshots/settings.png)
 
 ### Light Mode
 
-
+![LocalMind Light Theme](docs/screenshots/light-theme.png)
 
 ## Features
 
@@ -61,16 +61,16 @@ The goal is simple: create a lightweight, accessible and customizable AI workspa
 
 ## Technology Stack
 
-| Technology | Purpose                       |
-| ---------- | ----------------------------- |
-| React      | User interface                |
-| JavaScript | Application logic             |
-| Tauri 2    | Desktop framework             |
-| Rust       | Native application backend    |
-| SQLite     | Local conversation storage    |
-| Ollama     | Local AI runtime              |
-| Qwen3 1.7B | Language model                |
-| Vite       | Development and build tooling |
+| Technology | Purpose |
+|---|---|
+| React | User interface |
+| JavaScript | Application logic |
+| Tauri 2 | Desktop framework |
+| Rust | Native application backend |
+| SQLite | Local conversation storage |
+| Ollama | Local AI runtime |
+| Qwen3 1.7B | Language model |
+| Vite | Development and build tooling |
 
 ---
 
@@ -82,8 +82,8 @@ The goal is simple: create a lightweight, accessible and customizable AI workspa
 
 Choose your preferred installer:
 
-- [**Download EXE Installer**](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest/download/LocalMind_0.1.0_x64-setup.exe) — Recommended
-- [**Download MSI Installer**](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest/download/LocalMind_0.1.0_x64_en-US.msi)
+- **[Download EXE Installer](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest/download/LocalMind_0.1.0_x64-setup.exe)** — Recommended
+- **[Download MSI Installer](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest/download/LocalMind_0.1.0_x64_en-US.msi)**
 
 ### Requirements
 
@@ -209,4 +209,6 @@ GitHub: [@lakshyadeep-glitch](https://github.com/lakshyadeep-glitch)
 
 ---
 
-\<p align="center">   \<strong>LocalMind — Your AI. Your Machine. Your Space.\</strong> \</p>
+<p align="center">
+  <strong>LocalMind — Your AI. Your Machine. Your Space.</strong>
+</p>

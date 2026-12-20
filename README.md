@@ -2,7 +2,11 @@
 
 ### Your AI. Your Machine. Your Space.
 
-A locally running AI desktop assistant powered by **Ollama and Qwen3**, built with React, Tauri and SQLite.
+<p align="center">
+  <a href="https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest">
+    <img src="https://img.shields.io/badge/DOWNLOAD-LOCALMIND_v0.1.0-success?style=for-the-badge&logo=windows" alt="Download LocalMind">
+  </a>
+</p>
 
 <p align="center">
   <img src="src-tauri/icons/localmind-logo.svg" width="110" alt="LocalMind logo">
@@ -11,6 +15,8 @@ A locally running AI desktop assistant powered by **Ollama and Qwen3**, built wi
 <p align="center">
   <strong>A personal AI workspace designed to run locally on your computer.</strong>
 </p>
+
+A locally running AI desktop assistant powered by **Ollama and Qwen3**, built with React, Tauri and SQLite.
 
 ![Version](https://img.shields.io/badge/version-0.1.0-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)
@@ -56,13 +62,15 @@ The goal is simple: create a lightweight, accessible and customizable AI workspa
 | Qwen3 1.7B | Language model |
 | Vite | Development and build tooling |
 
+---
+
 ## Download
 
 ### Windows
 
 **Latest Release: [LocalMind v0.1.0](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest)**
 
-Download either Windows installer:
+Choose your preferred installer:
 
 - **[Download EXE Installer](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest/download/LocalMind_0.1.0_x64-setup.exe)** — Recommended
 - **[Download MSI Installer](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest/download/LocalMind_0.1.0_x64_en-US.msi)**
@@ -73,13 +81,15 @@ Download either Windows installer:
 - Ollama installed and running.
 - Qwen3 1.7B model downloaded.
 
-**Note:** Ollama and the AI model are not bundled with the installer. Install Ollama separately and download the model using:
+**Important:** Ollama and the AI model are not included in the installers. Install Ollama separately and download the model using:
 
 ```bash
 ollama pull qwen3:1.7b
 ```
 
 Start Ollama before opening LocalMind.
+
+---
 
 ## Run from Source
 
@@ -176,4 +186,14 @@ LocalMind is an ongoing personal project. Suggestions, bug reports and contribut
 
 ## Developer
 
-**Lakshya Deep
+**Lakshya Deep Ningwal**
+
+Computer Science and Engineering student interested in software development, AI and open-source technology.
+
+GitHub: [@lakshyadeep-glitch](https://github.com/lakshyadeep-glitch)
+
+---
+
+<p align="center">
+  <strong>LocalMind — Your AI. Your Machine. Your Space.</strong>
+</p>

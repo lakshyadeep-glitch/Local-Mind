@@ -60,9 +60,12 @@ The goal is simple: create a lightweight, accessible and customizable AI workspa
 
 ### Windows
 
-**[Download LocalMind](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest)**
+**Latest Release: [LocalMind v0.1.0](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest)**
 
-The Windows installer will be published here when the first downloadable release is ready.
+Download either Windows installer:
+
+- **[Download EXE Installer](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest/download/LocalMind_0.1.0_x64-setup.exe)** — Recommended
+- **[Download MSI Installer](https://github.com/lakshyadeep-glitch/Local-Mind/releases/latest/download/LocalMind_0.1.0_x64_en-US.msi)**
 
 ### Requirements
 
@@ -70,7 +73,7 @@ The Windows installer will be published here when the first downloadable release
 - Ollama installed and running.
 - Qwen3 1.7B model downloaded.
 
-Download the model using:
+**Note:** Ollama and the AI model are not bundled with the installer. Install Ollama separately and download the model using:
 
 ```bash
 ollama pull qwen3:1.7b
@@ -110,7 +113,7 @@ npx tauri dev
 npx tauri build
 ```
 
-The generated Windows installer can be found under:
+The generated Windows installers can be found under:
 
 ```text
 src-tauri/target/release/bundle/
@@ -173,14 +176,4 @@ LocalMind is an ongoing personal project. Suggestions, bug reports and contribut
 
 ## Developer
 
-**Lakshya Deep Ningwal**
-
-Computer Science and Engineering student interested in software development, AI and open-source technology.
-
-GitHub: [@lakshyadeep-glitch](https://github.com/lakshyadeep-glitch)
-
----
-
-<p align="center">
-  <strong>LocalMind — Your AI. Your Machine. Your Space.</strong>
-</p>
+**Lakshya Deep
